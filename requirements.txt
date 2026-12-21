@@ -1,0 +1,11 @@
+pandas
+numpy
+tensorflow
+tensorboard
+nltk
+scikit-learn
+gensim
+flask
+requests
+imblearn
+ipykernel
