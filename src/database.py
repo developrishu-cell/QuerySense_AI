@@ -1,7 +1,10 @@
 import os
 import sys
 import mysql.connector
+from dotenv import load_dotenv
 from src.exception import CustomException
+
+load_dotenv()
 
 DB_CONFIG = {
     "host": os.getenv("DB_HOST", "localhost"),

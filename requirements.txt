@@ -9,4 +9,4 @@ flask
 requests
 imblearn
 ipykernel
-pymysql
+python-dotenv
