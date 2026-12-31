@@ -49,7 +49,20 @@ Classification and cleanup jobs access MySQL through the service layer independe
 
 The NLP experiments used the **Banking77** dataset, which contains banking support queries organized into 77 categories. Word2Vec embeddings (CBOW and Skip-Gram) with an artificial neural network were explored, and the TF-IDF + Logistic Regression approach performed better in the project's experiments. The selected pipeline is saved with `joblib` for inference.
 
-> Add your measured evaluation results here before publishing: accuracy, macro F1-score, test-set size, and a comparison of the experimented models. Do not report metrics you have not verified.
+CBOW + ANN:
+    accuracy                           0.72      2001
+   macro avg       0.72      0.71      0.70      2001
+weighted avg       0.73      0.72      0.72      2001
+
+Skip-gram + ANN:
+    accuracy                           0.80      2001
+   macro avg       0.81      0.79      0.79      2001
+weighted avg       0.81      0.80      0.80      2001
+
+TF-IDF + Logistic regression:
+    accuracy                           0.87      2001
+   macro avg       0.88      0.86      0.87      2001
+weighted avg       0.88      0.87      0.87      2001
 
 ## Project layout
 
